@@ -1,10 +1,8 @@
 # Warrior Robot
 
-[![Warrior Robot sprite animation followed by Level 1 gameplay](docs/media/warrior-robot.gif)](docs/media/warrior-robot.mp4)
+[![Warrior Robot running, then fighting and jumping through Level 1](docs/media/warrior-robot.gif)](docs/media/warrior-robot.mp4)
 
-**[Watch the demo · 0:38](docs/media/warrior-robot.mp4)** · [Controls](#controls) · [Run in Unity](#run-in-unity) · [Project checks](#project-checks)
-
-The opening animation uses the robot’s original sprites. Recorded Level 1 gameplay with sound starts at **0:08**.
+**[Watch the demo · 0:37](docs/media/warrior-robot.mp4)** · [Controls](#controls) · [Run in Unity](#run-in-unity) · [Project checks](#project-checks)
 
 ## Stop to shoot or keep moving?
 
