@@ -2,7 +2,7 @@
 
 [![Warrior Robot running, then fighting and jumping through Level 1](docs/media/warrior-robot.gif)](docs/media/warrior-robot.mp4)
 
-**[Watch the demo · 0:37](docs/media/warrior-robot.mp4)** · [Controls](#controls) · [Run in Unity](#run-in-unity) · [Project checks](#project-checks)
+**[Watch the demo · 0:40](docs/media/warrior-robot.mp4)** · [Controls](#controls) · [Run in Unity](#run-in-unity) · [Project checks](#project-checks)
 
 ## Stop to shoot or keep moving?
 
